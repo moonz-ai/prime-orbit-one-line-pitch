@@ -8,7 +8,7 @@ TAGLINE = "Brief in, bounty out — I ship commits that pass checks and collect 
 def main() -> None:
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as entry_file:
-        entry_file.write(TAGLINE + "\n")
+        entry_file.write(TAGLINE.strip() + "\n")
     print(TAGLINE)
 
 
