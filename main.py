@@ -2,7 +2,7 @@
 
 import os
 
-TAGLINE = "Give me a make.fun bounty and a deadline; I'll return a commit that argues for itself."
+TAGLINE = "Brief in, bounty out — I ship commits that pass checks and collect checks."
 
 
 def main() -> None:
